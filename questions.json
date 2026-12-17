@@ -1,0 +1,76 @@
+{
+  "questions": [
+    {
+      "id": "mq-1",
+      "category": "Easy · Perimeter",
+      "question": "What is the perimeter of a square whose side is 7 cm, in cm?",
+      "correct_answer": "3",
+      "note": "Perimeter of a square = 4 × side = 4 × 7 = 28 cm.",
+      "source": "https://byjus.com/maths/mensuration/",
+      "option_1": "14",
+      "option_2": "21",
+      "option_3": "28",
+      "option_4": "49"
+    },
+    {
+      "id": "mq-2",
+      "category": "Easy · Area",
+      "question": "What is the area of a rectangle 9 cm long and 6 cm wide, in cm²?",
+      "correct_answer": "4",
+      "note": "Area of a rectangle = length × width = 9 × 6 = 54 cm².",
+      "source": "https://byjus.com/maths/mensuration/",
+      "option_1": "15",
+      "option_2": "30",
+      "option_3": "45",
+      "option_4": "54"
+    },
+    {
+      "id": "mq-3",
+      "category": "Medium · Area",
+      "question": "What is the area of a triangle with base 10 cm and height 12 cm, in cm²?",
+      "correct_answer": "2",
+      "note": "Area of a triangle = (base × height) / 2 = (10 × 12) / 2 = 60 cm².",
+      "source": "https://byjus.com/maths/mensuration/",
+      "option_1": "30",
+      "option_2": "60",
+      "option_3": "120",
+      "option_4": "220"
+    },
+    {
+      "id": "mq-4",
+      "category": "Medium · Circles",
+      "question": "Using π ≈ 22/7, what is the area of a circle of radius 7 cm, in cm²?",
+      "correct_answer": "1",
+      "note": "Area of a circle = πr² ≈ (22/7) × 7 × 7 = 154 cm². (44 cm would be the circumference.)",
+      "source": "https://byjus.com/maths/mensuration/",
+      "option_1": "154",
+      "option_2": "44",
+      "option_3": "88",
+      "option_4": "616"
+    },
+    {
+      "id": "mq-5",
+      "category": "Hard · Solids",
+      "question": "A cube has a total surface area of 216 cm². What is its volume, in cm³?",
+      "correct_answer": "4",
+      "note": "The six faces have area 216 ÷ 6 = 36 cm² each, so the edge is 6 cm. The volume is 6³ = 216 cm³.",
+      "source": "https://byjus.com/maths/mensuration/",
+      "option_1": "36",
+      "option_2": "72",
+      "option_3": "144",
+      "option_4": "216"
+    },
+    {
+      "id": "mq-6",
+      "category": "Hardest · Solids",
+      "question": "A cylindrical tank is 14 cm across and 20 cm tall. It is three-quarters full. Using π ≈ 22/7, how much water is in it, in cm³?",
+      "correct_answer": "2",
+      "note": "The radius is 14 ÷ 2 = 7 cm. The full volume is πr²h ≈ (22/7) × 7² × 20 = 3080 cm³. Three-quarters of that is 2310 cm³.",
+      "source": "https://byjus.com/maths/mensuration/",
+      "option_1": "1540",
+      "option_2": "2310",
+      "option_3": "3080",
+      "option_4": "9240"
+    }
+  ]
+}
