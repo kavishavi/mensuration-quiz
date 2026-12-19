@@ -69,7 +69,16 @@
   function ls(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function lsset(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   function lsdel(k) { try { localStorage.removeItem(k); } catch (e) {} }
-  function puzzleOf() { return 1; }
+  var round = window.qbDailyRound;
+  if (!round || !round.live || !Number.isInteger(round.puzzle) || round.puzzle < 1) return;
+  function localDay() {
+    var d = new Date();
+    return d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
+  }
+  function isLive() { return localDay() === round.day; }
+  function puzzleOf() { return round.puzzle; }
+  // Preserve the original round's receipt/opt-out. All new ones are per date.
+  var receiptSuffix = round.puzzle === 1 ? '1' : round.day;
   function netToday() { return new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' }); }
   function token() {
     var t = ls('qb_token');
@@ -79,7 +88,7 @@
     }
     return t;
   }
-  function progress() { try { return JSON.parse(ls('mensuration_set_1') || 'null'); } catch (e) { return null; } }
+  function progress() { try { return JSON.parse(ls(round.key) || 'null'); } catch (e) { return null; } }
   function finished(a) {
     if (!a || a.length !== 6) return false;
     for (var i = 0; i < a.length; i++) {
@@ -110,8 +119,8 @@
   }
   // Keep this standalone puzzle’s receipts separate from every daily game.
   // Keep the display name and device token shared, but never share result state.
-  function postKey() { return 'qb_post_' + QUIZ + '_1'; }
-  function removedKey() { return 'qb_removed_' + QUIZ + '_1'; }
+  function postKey() { return 'qb_post_' + QUIZ + '_' + receiptSuffix; }
+  function removedKey() { return 'qb_removed_' + QUIZ + '_' + receiptSuffix; }
   function optedOut() { return ls(removedKey()) === '1'; }
   function allowPost() { lsset(removedKey(), '0'); }
   function posted() {
@@ -190,7 +199,7 @@
     });
   }
   function post() {
-    if (posting || posted() || optedOut()) return;
+    if (!isLive() || posting || posted() || optedOut()) return;
     var a = progress();
     if (!finished(a)) return;
     checkedThisPage = true;
@@ -204,6 +213,7 @@
     // posted score for this specific game + puzzle + device before writing.
     findExisting(device).then(function (rows) {
       if (rows && rows[0] && rows[0].id) return rows;
+      if (!isLive()) return [];
       var name = ls('qb_name');
       if (!name) return [];
       return fetch(SUPA_URL + '/rest/v1/results', {
@@ -230,7 +240,7 @@
         tellParentRefresh();
       } else if (ls(key) === pending) {
         lsdel(key);
-        if (!ls('qb_name')) askName();
+        if (isLive() && !ls('qb_name')) askName();
       }
       renderLine();
     }).catch(function () {
@@ -241,7 +251,7 @@
   }
   function removePost() {
     var p = posted();
-    if (!p || !p.id) return;
+    if (!isLive() || !p || !p.id) return;
     fetch(SUPA_URL + '/rest/v1/results?id=eq.' + encodeURIComponent(p.id), {
       method: 'DELETE',
       headers: { 'apikey': SUPA_KEY, 'Authorization': 'Bearer ' + SUPA_KEY, 'x-device-token': token() }
@@ -345,7 +355,7 @@
   }
 
   function tick() {
-    if (!finished(progress())) return;
+    if (!isLive() || !finished(progress())) return;
     if (!posted() && !optedOut() && !posting && !postScheduled && !checkedThisPage) {
       postScheduled = true;
       setTimeout(function () { postScheduled = false; if (!posted() && !optedOut()) post(); }, Math.floor(Math.random() * 2000));

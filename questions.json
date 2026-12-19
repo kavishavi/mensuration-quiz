@@ -72,5 +72,546 @@
       "option_3": "3080",
       "option_4": "9240"
     }
+  ],
+  "days": [
+    {
+      "date": "2026-12-17",
+      "questions": [
+        {
+          "id": "mq-1",
+          "category": "Easy · Perimeter",
+          "question": "What is the perimeter of a square whose side is 7 cm, in cm?",
+          "correct_answer": "3",
+          "note": "Perimeter of a square = 4 × side = 4 × 7 = 28 cm.",
+          "source": "https://byjus.com/maths/mensuration/",
+          "option_1": "14",
+          "option_2": "21",
+          "option_3": "28",
+          "option_4": "49"
+        },
+        {
+          "id": "mq-2",
+          "category": "Easy · Area",
+          "question": "What is the area of a rectangle 9 cm long and 6 cm wide, in cm²?",
+          "correct_answer": "4",
+          "note": "Area of a rectangle = length × width = 9 × 6 = 54 cm².",
+          "source": "https://byjus.com/maths/mensuration/",
+          "option_1": "15",
+          "option_2": "30",
+          "option_3": "45",
+          "option_4": "54"
+        },
+        {
+          "id": "mq-3",
+          "category": "Medium · Area",
+          "question": "What is the area of a triangle with base 10 cm and height 12 cm, in cm²?",
+          "correct_answer": "2",
+          "note": "Area of a triangle = (base × height) / 2 = (10 × 12) / 2 = 60 cm².",
+          "source": "https://byjus.com/maths/mensuration/",
+          "option_1": "30",
+          "option_2": "60",
+          "option_3": "120",
+          "option_4": "220"
+        },
+        {
+          "id": "mq-4",
+          "category": "Medium · Circles",
+          "question": "Using π ≈ 22/7, what is the area of a circle of radius 7 cm, in cm²?",
+          "correct_answer": "1",
+          "note": "Area of a circle = πr² ≈ (22/7) × 7 × 7 = 154 cm². (44 cm would be the circumference.)",
+          "source": "https://byjus.com/maths/mensuration/",
+          "option_1": "154",
+          "option_2": "44",
+          "option_3": "88",
+          "option_4": "616"
+        },
+        {
+          "id": "mq-5",
+          "category": "Hard · Solids",
+          "question": "A cube has a total surface area of 216 cm². What is its volume, in cm³?",
+          "correct_answer": "4",
+          "note": "The six faces have area 216 ÷ 6 = 36 cm² each, so the edge is 6 cm. The volume is 6³ = 216 cm³.",
+          "source": "https://byjus.com/maths/mensuration/",
+          "option_1": "36",
+          "option_2": "72",
+          "option_3": "144",
+          "option_4": "216"
+        },
+        {
+          "id": "mq-6",
+          "category": "Hardest · Solids",
+          "question": "A cylindrical tank is 14 cm across and 20 cm tall. It is three-quarters full. Using π ≈ 22/7, how much water is in it, in cm³?",
+          "correct_answer": "2",
+          "note": "The radius is 14 ÷ 2 = 7 cm. The full volume is πr²h ≈ (22/7) × 7² × 20 = 3080 cm³. Three-quarters of that is 2310 cm³.",
+          "source": "https://byjus.com/maths/mensuration/",
+          "option_1": "1540",
+          "option_2": "2310",
+          "option_3": "3080",
+          "option_4": "9240"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "questions": [
+        {
+          "id": "mq-7",
+          "category": "Easy · Perimeter",
+          "question": "A regular pentagon has five equal sides of 6 cm. What is its perimeter?",
+          "option_1": "24 cm",
+          "option_2": "30 cm",
+          "option_3": "36 cm",
+          "option_4": "42 cm",
+          "correct_answer": "2",
+          "note": "Perimeter is the sum of the sides: 5 × 6 = 30 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/c-geometric-formulas"
+        },
+        {
+          "id": "mq-8",
+          "category": "Easy · Area",
+          "question": "A parallelogram has a base of 9 cm and a perpendicular height of 4 cm. What is its area?",
+          "option_1": "18 cm²",
+          "option_2": "26 cm²",
+          "option_3": "45 cm²",
+          "option_4": "36 cm²",
+          "correct_answer": "4",
+          "note": "Area = base × perpendicular height = 9 × 4 = 36 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/c-geometric-formulas"
+        },
+        {
+          "id": "mq-9",
+          "category": "Medium · Trapezoids",
+          "question": "A trapezoid has parallel sides of 8 m and 14 m, with a perpendicular height of 5 m. What is its area?",
+          "option_1": "55 m²",
+          "option_2": "40 m²",
+          "option_3": "65 m²",
+          "option_4": "110 m²",
+          "correct_answer": "1",
+          "note": "Average the parallel sides and multiply by height: (8 + 14) ÷ 2 × 5 = 55 m².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-10",
+          "category": "Medium · Circumference",
+          "question": "A wheel 70 cm in diameter makes three full turns without slipping. Using π ≈ 22/7, how far does it travel?",
+          "option_1": "220 cm",
+          "option_2": "440 cm",
+          "option_3": "660 cm",
+          "option_4": "880 cm",
+          "correct_answer": "3",
+          "note": "One turn covers πd ≈ (22/7) × 70 = 220 cm. Three turns cover 660 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures"
+        },
+        {
+          "id": "mq-11",
+          "category": "Hard · Surface area",
+          "question": "A lidless rectangular box is 10 cm long, 8 cm wide and 6 cm high. How much cardboard covers its base and four walls, excluding tabs?",
+          "option_1": "216 cm²",
+          "option_2": "296 cm²",
+          "option_3": "326 cm²",
+          "option_4": "376 cm²",
+          "correct_answer": "2",
+          "note": "The base uses 10 × 8 = 80 cm². The walls use 2 × 10 × 6 + 2 × 8 × 6 = 216 cm². Total: 296 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        },
+        {
+          "id": "mq-12",
+          "category": "Hardest · Volume",
+          "question": "A solid sphere of radius 6 cm is melted and recast into identical solid spheres of radius 2 cm, with no material lost. How many small spheres are made?",
+          "option_1": "9",
+          "option_2": "18",
+          "option_3": "36",
+          "option_4": "27",
+          "correct_answer": "4",
+          "note": "Sphere volume is proportional to the cube of the radius. The volume ratio is (6 ÷ 2)³ = 27.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/c-geometric-formulas"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "questions": [
+        {
+          "id": "mq-13",
+          "category": "Easy · Unknown side",
+          "question": "A rectangle has a perimeter of 38 m and a length of 12 m. What is its width?",
+          "option_1": "5 m",
+          "option_2": "9 m",
+          "option_3": "7 m",
+          "option_4": "14 m",
+          "correct_answer": "3",
+          "note": "Half the perimeter is length plus width: 38 ÷ 2 − 12 = 7 m.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-14",
+          "category": "Easy · Triangle area",
+          "question": "A triangle has an area of 42 cm² and a base of 12 cm. What is its perpendicular height?",
+          "option_1": "7 cm",
+          "option_2": "6 cm",
+          "option_3": "8 cm",
+          "option_4": "14 cm",
+          "correct_answer": "1",
+          "note": "Since area = base × height ÷ 2, height = 2 × 42 ÷ 12 = 7 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-15",
+          "category": "Medium · Composite area",
+          "question": "A 12 m by 9 m patio has a 4 m by 3 m flower bed inside it. What area is left to pave?",
+          "option_1": "84 m²",
+          "option_2": "92 m²",
+          "option_3": "108 m²",
+          "option_4": "96 m²",
+          "correct_answer": "4",
+          "note": "Subtract the bed area from the patio area: 12 × 9 − 4 × 3 = 96 m².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures"
+        },
+        {
+          "id": "mq-16",
+          "category": "Medium · Semicircle perimeter",
+          "question": "A semicircle has a diameter of 14 cm. Using π ≈ 22/7, what is the length of its full boundary, including the straight edge?",
+          "option_1": "22 cm",
+          "option_2": "36 cm",
+          "option_3": "44 cm",
+          "option_4": "58 cm",
+          "correct_answer": "2",
+          "note": "The curved part is half the circumference: (22/7) × 14 ÷ 2 = 22 cm. Add the 14 cm diameter to get 36 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures"
+        },
+        {
+          "id": "mq-17",
+          "category": "Hard · Unit conversion",
+          "question": "A rectangular tank measures 50 cm by 40 cm by 35 cm inside. How many litres does it hold when full? Use 1 litre = 1,000 cm³.",
+          "option_1": "70 L",
+          "option_2": "35 L",
+          "option_3": "50 L",
+          "option_4": "75 L",
+          "correct_answer": "1",
+          "note": "Volume = 50 × 40 × 35 = 70,000 cm³. Divide by 1,000 to get 70 L.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        },
+        {
+          "id": "mq-18",
+          "category": "Hardest · Cone and cylinder",
+          "question": "A cone and a cylinder each have base radius 7 cm and height 9 cm. Using π ≈ 22/7, how much larger is the cylinder's volume than the cone's?",
+          "option_1": "462 cm³",
+          "option_2": "616 cm³",
+          "option_3": "924 cm³",
+          "option_4": "1386 cm³",
+          "correct_answer": "3",
+          "note": "The cylinder holds (22/7) × 7² × 9 = 1,386 cm³. The cone holds one third of that, 462 cm³. Difference: 924 cm³.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/c-geometric-formulas"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "questions": [
+        {
+          "id": "mq-19",
+          "category": "Easy · Fencing",
+          "question": "A rectangular yard is 17 m long and 8 m wide. How much fence is needed to go all the way around it?",
+          "option_1": "25 m",
+          "option_2": "50 m",
+          "option_3": "42 m",
+          "option_4": "68 m",
+          "correct_answer": "2",
+          "note": "Add two lengths and two widths: 2 × (17 + 8) = 50 m.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-20",
+          "category": "Easy · Square area",
+          "question": "A square tile is 13 cm on each side. What area does it cover?",
+          "option_1": "156 cm²",
+          "option_2": "182 cm²",
+          "option_3": "196 cm²",
+          "option_4": "169 cm²",
+          "correct_answer": "4",
+          "note": "Area = side² = 13 × 13 = 169 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-21",
+          "category": "Medium · Rhombus",
+          "question": "A rhombus has diagonals of 16 cm and 11 cm. What is its area?",
+          "option_1": "88 cm²",
+          "option_2": "72 cm²",
+          "option_3": "96 cm²",
+          "option_4": "176 cm²",
+          "correct_answer": "1",
+          "note": "Its diagonals split it into four right triangles. Their total area is 16 × 11 ÷ 2 = 88 cm².",
+          "source": "https://www.mathsisfun.com/geometry/rhombus.html"
+        },
+        {
+          "id": "mq-22",
+          "category": "Medium · Tiling",
+          "question": "A floor measures 4 m by 3 m. Square tiles have sides of 20 cm. How many whole tiles cover the floor, with no gaps or cuts?",
+          "option_1": "200",
+          "option_2": "240",
+          "option_3": "300",
+          "option_4": "360",
+          "correct_answer": "3",
+          "note": "Fit 400 ÷ 20 = 20 tiles along one side and 300 ÷ 20 = 15 along the other: 20 × 15 = 300.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-23",
+          "category": "Hard · Annulus",
+          "question": "A circular path surrounds a circular lawn. The outer radius is 10 m and the lawn radius is 6 m. What is the exact area of the path?",
+          "option_1": "16 π m²",
+          "option_2": "64 π m²",
+          "option_3": "36 π m²",
+          "option_4": "100 π m²",
+          "correct_answer": "2",
+          "note": "Subtract the inner disk from the outer disk: π(10² − 6²) = 64π m².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures"
+        },
+        {
+          "id": "mq-24",
+          "category": "Hardest · Open cylinder",
+          "question": "A cylindrical container has radius 4 cm, height 9 cm and no lid. What is its exact surface area, including the base?",
+          "option_1": "72 π cm²",
+          "option_2": "96 π cm²",
+          "option_3": "104 π cm²",
+          "option_4": "88 π cm²",
+          "correct_answer": "4",
+          "note": "The side is 2πrh = 72π cm². Add one circular base, 16π cm², to get 88π cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "questions": [
+        {
+          "id": "mq-25",
+          "category": "Easy · Triangle perimeter",
+          "question": "A triangular pennant has sides of 9 cm, 12 cm and 15 cm. How much ribbon goes around the three edges?",
+          "option_1": "33 cm",
+          "option_2": "30 cm",
+          "option_3": "36 cm",
+          "option_4": "45 cm",
+          "correct_answer": "3",
+          "note": "Perimeter = 9 + 12 + 15 = 36 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-26",
+          "category": "Easy · Cube edges",
+          "question": "Each edge of a wire-frame cube is 7 cm long. How much wire is used for all 12 edges?",
+          "option_1": "84 cm",
+          "option_2": "49 cm",
+          "option_3": "63 cm",
+          "option_4": "96 cm",
+          "correct_answer": "1",
+          "note": "There are 12 edges of equal length: 12 × 7 = 84 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/c-geometric-formulas"
+        },
+        {
+          "id": "mq-27",
+          "category": "Medium · Hexagon area",
+          "question": "A regular hexagon is divided into six triangles of equal area. Each triangle covers 12 cm². What is the area of the hexagon?",
+          "option_1": "60 cm²",
+          "option_2": "48 cm²",
+          "option_3": "84 cm²",
+          "option_4": "72 cm²",
+          "correct_answer": "4",
+          "note": "Add the six equal areas: 6 × 12 = 72 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-28",
+          "category": "Medium · Reverse trapezoid area",
+          "question": "A trapezoid has area 63 cm² and perpendicular height 7 cm. One parallel side is 8 cm. How long is the other?",
+          "option_1": "8 cm",
+          "option_2": "10 cm",
+          "option_3": "11 cm",
+          "option_4": "18 cm",
+          "correct_answer": "2",
+          "note": "The parallel sides add to 2 × 63 ÷ 7 = 18 cm, so the missing length is 18 − 8 = 10 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-29",
+          "category": "Hard · Recasting",
+          "question": "A solid cube of side 6 cm is melted and cast without loss into a rectangular block with a 9 cm by 4 cm base. What is the block’s height?",
+          "option_1": "6 cm",
+          "option_2": "4 cm",
+          "option_3": "8 cm",
+          "option_4": "9 cm",
+          "correct_answer": "1",
+          "note": "The cube gives 216 cm³ of material. Height = 216 ÷ (9 × 4) = 6 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        },
+        {
+          "id": "mq-30",
+          "category": "Hardest · Water rise",
+          "question": "A solid object is fully immersed in a rectangular aquarium with a 30 cm by 20 cm base. The water rises 4 cm without spilling. What is the object’s volume?",
+          "option_1": "1200 cm³",
+          "option_2": "1800 cm³",
+          "option_3": "2400 cm³",
+          "option_4": "3000 cm³",
+          "correct_answer": "3",
+          "note": "The object displaces a layer of water 4 cm deep. Its volume is 30 × 20 × 4 = 2,400 cm³.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "questions": [
+        {
+          "id": "mq-31",
+          "category": "Easy · Radius",
+          "question": "A round tabletop is 86 cm across its centre. What is its radius?",
+          "option_1": "46 cm",
+          "option_2": "43 cm",
+          "option_3": "57 cm",
+          "option_4": "172 cm",
+          "correct_answer": "2",
+          "note": "Radius = diameter ÷ 2 = 86 ÷ 2 = 43 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures"
+        },
+        {
+          "id": "mq-32",
+          "category": "Easy · Rectangle width",
+          "question": "A rectangular banner covers 108 square feet. It is 12 feet long. What is its width?",
+          "option_1": "8 ft",
+          "option_2": "12 ft",
+          "option_3": "18 ft",
+          "option_4": "9 ft",
+          "correct_answer": "4",
+          "note": "Width = area ÷ length = 108 ÷ 12 = 9 ft.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-33",
+          "category": "Medium · Cube surface",
+          "question": "A cube-shaped gift box has edges of 5 cm. What is the total area of its six faces?",
+          "option_1": "150 cm²",
+          "option_2": "125 cm²",
+          "option_3": "100 cm²",
+          "option_4": "120 cm²",
+          "correct_answer": "1",
+          "note": "Each face covers 5 × 5 = 25 cm²; multiply by six to get 150 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        },
+        {
+          "id": "mq-34",
+          "category": "Medium · Cost and area",
+          "question": "A rectangular deck measures 7 m by 5 m. Paint costs ₹90 for each square metre of coverage. How many rupees does it cost to coat the deck once?",
+          "option_1": "2700",
+          "option_2": "3500",
+          "option_3": "3150",
+          "option_4": "4200",
+          "correct_answer": "3",
+          "note": "Area is 7 × 5 = 35 m². At ₹90 per m², one coat costs 35 × 90 = ₹3,150.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-35",
+          "category": "Hard · Cone volume",
+          "question": "A right circular cone has radius 3 cm and height 8 cm. What is its exact volume?",
+          "option_1": "12 π cm³",
+          "option_2": "24 π cm³",
+          "option_3": "18 π cm³",
+          "option_4": "72 π cm³",
+          "correct_answer": "2",
+          "note": "Volume = πr²h ÷ 3 = π × 3² × 8 ÷ 3 = 24π cm³.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/c-geometric-formulas"
+        },
+        {
+          "id": "mq-36",
+          "category": "Hardest · Scaling",
+          "question": "A solid rectangular model has volume 135 cm³. Every length on a second, geometrically similar model is 2/3 as large. What is the second model’s volume?",
+          "option_1": "60 cm³",
+          "option_2": "90 cm³",
+          "option_3": "45 cm³",
+          "option_4": "40 cm³",
+          "correct_answer": "4",
+          "note": "All three dimensions shrink by 2/3, so volume scales by (2/3)³ = 8/27. The result is 135 × 8/27 = 40 cm³.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/c-geometric-formulas"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "questions": [
+        {
+          "id": "mq-37",
+          "category": "Easy · Triangle area",
+          "question": "A triangular sign has base 18 cm and perpendicular height 5 cm. How much paper covers one face?",
+          "option_1": "23 cm²",
+          "option_2": "50 cm²",
+          "option_3": "45 cm²",
+          "option_4": "90 cm²",
+          "correct_answer": "3",
+          "note": "Area = 18 × 5 ÷ 2 = 45 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-38",
+          "category": "Easy · Volume",
+          "question": "A rectangular storage crate is 11 cm long, 8 cm wide and 5 cm high inside. What is its capacity?",
+          "option_1": "440 cm³",
+          "option_2": "420 cm³",
+          "option_3": "480 cm³",
+          "option_4": "520 cm³",
+          "correct_answer": "1",
+          "note": "Capacity = length × width × height = 11 × 8 × 5 = 440 cm³.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        },
+        {
+          "id": "mq-39",
+          "category": "Medium · Circle area",
+          "question": "A circle has diameter 12 cm. What is its exact area?",
+          "option_1": "24 π cm²",
+          "option_2": "72 π cm²",
+          "option_3": "144 π cm²",
+          "option_4": "36 π cm²",
+          "correct_answer": "4",
+          "note": "The radius is 6 cm. Area = πr² = 36π cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures"
+        },
+        {
+          "id": "mq-40",
+          "category": "Medium · Joined shapes",
+          "question": "A 6 cm-long edge of one 6 cm by 4 cm rectangle is glued flush to a matching edge of an identical rectangle. What is the perimeter of the new shape?",
+          "option_1": "20 cm",
+          "option_2": "28 cm",
+          "option_3": "32 cm",
+          "option_4": "40 cm",
+          "correct_answer": "2",
+          "note": "The two rectangles form a 6 cm by 8 cm rectangle. The common edge is inside, so perimeter = 2 × (6 + 8) = 28 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-41",
+          "category": "Hard · Sphere surface",
+          "question": "Two spheres have radii of 3 cm and 5 cm. What is the exact difference between their surface areas?",
+          "option_1": "64 π cm²",
+          "option_2": "16 π cm²",
+          "option_3": "32 π cm²",
+          "option_4": "100 π cm²",
+          "correct_answer": "1",
+          "note": "Sphere surface area is 4πr². The difference is 4π(25 − 9) = 64π cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/c-geometric-formulas"
+        },
+        {
+          "id": "mq-42",
+          "category": "Hardest · Cutting a solid",
+          "question": "A cube with edges of 8 cm is cut into smaller cubes with edges of 2 cm. By how much does the combined surface area increase?",
+          "option_1": "768 cm²",
+          "option_2": "1024 cm²",
+          "option_3": "1152 cm²",
+          "option_4": "1536 cm²",
+          "correct_answer": "3",
+          "note": "There are (8 ÷ 2)³ = 64 small cubes. Their combined surface area is 64 × 24 = 1,536 cm²; the original had 384 cm². The increase is 1,152 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        }
+      ]
+    }
   ]
 }
