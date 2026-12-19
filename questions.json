@@ -612,6 +612,545 @@
           "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "questions": [
+        {
+          "id": "mq-43",
+          "category": "Easy · Diameter",
+          "question": "A round plate has a radius of 11 cm. How wide is it through the centre?",
+          "option_1": "20 cm",
+          "option_2": "22 cm",
+          "option_3": "24 cm",
+          "option_4": "33 cm",
+          "correct_answer": "2",
+          "note": "The diameter is twice the radius: 2 × 11 = 22 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures"
+        },
+        {
+          "id": "mq-44",
+          "category": "Easy · Unknown side",
+          "question": "A square plot covers 81 m². How long is each side?",
+          "option_1": "6 m",
+          "option_2": "7 m",
+          "option_3": "8 m",
+          "option_4": "9 m",
+          "correct_answer": "4",
+          "note": "Each side is the square root of 81, which is 9 m.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-45",
+          "category": "Medium · Rhombus perimeter",
+          "question": "A rhombus has a perimeter of 72 cm. How long is one side?",
+          "option_1": "18 cm",
+          "option_2": "14 cm",
+          "option_3": "16 cm",
+          "option_4": "24 cm",
+          "correct_answer": "1",
+          "note": "All four sides are equal: 72 ÷ 4 = 18 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/c-geometric-formulas"
+        },
+        {
+          "id": "mq-46",
+          "category": "Medium · Paving",
+          "question": "A rectangular patio has area 48 m². Paving slabs each cover 0.5 m². How many slabs cover the patio with no gaps or waste?",
+          "option_1": "24",
+          "option_2": "72",
+          "option_3": "96",
+          "option_4": "84",
+          "correct_answer": "3",
+          "note": "Divide the area to cover by the area per slab: 48 ÷ 0.5 = 96.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/c-geometric-formulas"
+        },
+        {
+          "id": "mq-47",
+          "category": "Hard · Quadrant area",
+          "question": "From a circular sheet of radius 14 cm, you cut a 90° sector. Using π ≈ 22/7, what is the sector’s area?",
+          "option_1": "140 cm²",
+          "option_2": "154 cm²",
+          "option_3": "198 cm²",
+          "option_4": "308 cm²",
+          "correct_answer": "2",
+          "note": "90° is one quarter of 360°. The sector covers (22/7) × 14² ÷ 4 = 154 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures"
+        },
+        {
+          "id": "mq-48",
+          "category": "Hardest · Cylindrical pipe",
+          "question": "A straight pipe is 20 cm long. Its outer radius is 5 cm and its inner radius is 3 cm. What is the exact volume of the material it is made from?",
+          "option_1": "180 π cm³",
+          "option_2": "240 π cm³",
+          "option_3": "500 π cm³",
+          "option_4": "320 π cm³",
+          "correct_answer": "4",
+          "note": "Subtract the hole’s cylinder from the outer cylinder: π × (5² − 3²) × 20 = 320π cm³.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "questions": [
+        {
+          "id": "mq-49",
+          "category": "Easy · Perimeter",
+          "question": "A regular octagonal sign has eight sides of 4 cm each. What is its perimeter?",
+          "option_1": "24 cm",
+          "option_2": "28 cm",
+          "option_3": "32 cm",
+          "option_4": "36 cm",
+          "correct_answer": "3",
+          "note": "The perimeter adds all eight sides: 8 × 4 = 32 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-50",
+          "category": "Easy · Rectangle area",
+          "question": "A window is 120 cm wide and 85 cm high. What is its area?",
+          "option_1": "10200 cm²",
+          "option_2": "10080 cm²",
+          "option_3": "10100 cm²",
+          "option_4": "10500 cm²",
+          "correct_answer": "1",
+          "note": "Area = width × height = 120 × 85 = 10,200 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-51",
+          "category": "Medium · Parallelogram perimeter",
+          "question": "The adjacent sides of a parallelogram are 13 m and 7 m. What is its perimeter?",
+          "option_1": "20 m",
+          "option_2": "33 m",
+          "option_3": "46 m",
+          "option_4": "40 m",
+          "correct_answer": "4",
+          "note": "Opposite sides are equal, so the perimeter is 2 × (13 + 7) = 40 m.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/c-geometric-formulas"
+        },
+        {
+          "id": "mq-52",
+          "category": "Medium · Paint two faces",
+          "question": "A flat square sign has sides of 15 cm. What total area is painted if you paint both faces but not the edges?",
+          "option_1": "225 cm²",
+          "option_2": "450 cm²",
+          "option_3": "300 cm²",
+          "option_4": "900 cm²",
+          "correct_answer": "2",
+          "note": "Each face is 225 cm². Two faces give 450 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-53",
+          "category": "Hard · Rectangular frame",
+          "question": "A rectangular frame is 25 cm by 19 cm on the outside, with an opening of 21 cm by 15 cm. What area is covered by the frame alone?",
+          "option_1": "160 cm²",
+          "option_2": "140 cm²",
+          "option_3": "151 cm²",
+          "option_4": "175 cm²",
+          "correct_answer": "1",
+          "note": "Outer area minus opening: 25 × 19 − 21 × 15 = 475 − 315 = 160 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures"
+        },
+        {
+          "id": "mq-54",
+          "category": "Hardest · Surface and volume",
+          "question": "A sphere has total surface area 64π cm². What is its exact volume?",
+          "option_1": "125/3 π cm³",
+          "option_2": "128/3 π cm³",
+          "option_3": "256/3 π cm³",
+          "option_4": "512/3 π cm³",
+          "correct_answer": "3",
+          "note": "4πr² = 64π gives r = 4 cm. Volume = 4π × 4³ ÷ 3 = (256/3)π cm³.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/c-geometric-formulas"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "questions": [
+        {
+          "id": "mq-55",
+          "category": "Easy · Perimeter",
+          "question": "A rectangular garden is 16 m long and 11 m wide. How long is a path along one long side and one short side?",
+          "option_1": "22 m",
+          "option_2": "27 m",
+          "option_3": "32 m",
+          "option_4": "54 m",
+          "correct_answer": "2",
+          "note": "Add just the two sides asked for: 16 + 11 = 27 m.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-56",
+          "category": "Easy · Trapezoid height",
+          "question": "A trapezoidal plot covers 84 m² and its parallel sides are 10 m and 18 m. What is the perpendicular distance between those sides?",
+          "option_1": "4 m",
+          "option_2": "5 m",
+          "option_3": "8 m",
+          "option_4": "6 m",
+          "correct_answer": "4",
+          "note": "The average base length is (10 + 18) ÷ 2 = 14 m. Divide 84 by 14 to get a height of 6 m.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-57",
+          "category": "Medium · Reverse parallelogram area",
+          "question": "A parallelogram has area 84 m² and perpendicular height 7 m. How long is its base?",
+          "option_1": "12 m",
+          "option_2": "11 m",
+          "option_3": "14 m",
+          "option_4": "18 m",
+          "correct_answer": "1",
+          "note": "Base = area ÷ perpendicular height = 84 ÷ 7 = 12 m.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/c-geometric-formulas"
+        },
+        {
+          "id": "mq-58",
+          "category": "Medium · Kilometres and metres",
+          "question": "A straight rectangular strip is 0.4 km long and 5 m wide. What is its area in square metres?",
+          "option_1": "1000 m²",
+          "option_2": "1500 m²",
+          "option_3": "2000 m²",
+          "option_4": "2500 m²",
+          "correct_answer": "3",
+          "note": "Convert 0.4 km to 400 m. The area is 400 × 5 = 2,000 m².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-59",
+          "category": "Hard · Lateral surface",
+          "question": "A paper label wraps exactly once around a can of radius 5 cm and height 12 cm, covering its curved side only. What is the label’s exact area?",
+          "option_1": "105 π cm²",
+          "option_2": "120 π cm²",
+          "option_3": "110 π cm²",
+          "option_4": "144 π cm²",
+          "correct_answer": "2",
+          "note": "Unrolling the side gives a rectangle of width 2πr and height 12 cm. Area = 120π cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        },
+        {
+          "id": "mq-60",
+          "category": "Hardest · Volume comparison",
+          "question": "Two rectangular boxes have the same volume. The first has base 9 cm by 8 cm and height 10 cm. The second has base 12 cm by 5 cm. How tall is the second?",
+          "option_1": "11 cm",
+          "option_2": "13 cm",
+          "option_3": "15 cm",
+          "option_4": "12 cm",
+          "correct_answer": "4",
+          "note": "The first holds 720 cm³. The second base has area 60 cm², so its height is 720 ÷ 60 = 12 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "questions": [
+        {
+          "id": "mq-61",
+          "category": "Easy · Square perimeter",
+          "question": "A square table has a perimeter of 340 cm. How long is one edge?",
+          "option_1": "75 cm",
+          "option_2": "80 cm",
+          "option_3": "85 cm",
+          "option_4": "95 cm",
+          "correct_answer": "3",
+          "note": "Each of the four edges is 340 ÷ 4 = 85 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-62",
+          "category": "Easy · Triangle comparison",
+          "question": "Two triangles have the same base of 14 cm. One is 9 cm high and the other is 5 cm high. How much larger is the area of the taller one?",
+          "option_1": "28 cm²",
+          "option_2": "21 cm²",
+          "option_3": "42 cm²",
+          "option_4": "56 cm²",
+          "correct_answer": "1",
+          "note": "The difference in areas is half the common base times the height difference: 14 × 4 ÷ 2 = 28 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-63",
+          "category": "Medium · Cylinder volume",
+          "question": "A solid metal cylinder is 4 cm across and 15 cm long. What exact volume of metal does it contain?",
+          "option_1": "30 π cm³",
+          "option_2": "47 π cm³",
+          "option_3": "64 π cm³",
+          "option_4": "60 π cm³",
+          "correct_answer": "4",
+          "note": "Volume = πr²h = π × 2² × 15 = 60π cm³.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        },
+        {
+          "id": "mq-64",
+          "category": "Medium · Two rectangles",
+          "question": "An L-shaped counter is made from a 9 m by 4 m rectangle and a 3 m by 2 m rectangle with no overlap. What is its area?",
+          "option_1": "38 m²",
+          "option_2": "42 m²",
+          "option_3": "40 m²",
+          "option_4": "48 m²",
+          "correct_answer": "2",
+          "note": "Add the areas: 36 + 6 = 42 m².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures"
+        },
+        {
+          "id": "mq-65",
+          "category": "Hard · Right cone",
+          "question": "A cone has a base radius of 3 cm and slant height 5 cm. What is its exact outside surface area including its base?",
+          "option_1": "24 π cm²",
+          "option_2": "15 π cm²",
+          "option_3": "18 π cm²",
+          "option_4": "40 π cm²",
+          "correct_answer": "1",
+          "note": "Curved area is πr times slant height = 15π cm². The base adds 9π cm², for 24π cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/c-geometric-formulas"
+        },
+        {
+          "id": "mq-66",
+          "category": "Hardest · Stacked cubes",
+          "question": "Three cubes of side 4 cm are stacked face to face in a single column. What is the outside surface area of the stack?",
+          "option_1": "192 cm²",
+          "option_2": "240 cm²",
+          "option_3": "224 cm²",
+          "option_4": "288 cm²",
+          "correct_answer": "3",
+          "note": "The stack is a 4 × 4 × 12 cm rectangular solid. The outside area is 2 × (16 + 48 + 48) = 224 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "questions": [
+        {
+          "id": "mq-67",
+          "category": "Easy · Fence opening",
+          "question": "A rectangular pen measures 15 m by 10 m. A gate takes up 3 m of its boundary. How much fencing, not counting the gate, is needed?",
+          "option_1": "44 m",
+          "option_2": "47 m",
+          "option_3": "50 m",
+          "option_4": "53 m",
+          "correct_answer": "2",
+          "note": "The boundary is 50 m. Subtract the 3 m gate opening to get 47 m.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-68",
+          "category": "Easy · Area unit",
+          "question": "A square metre contains how many square centimetres?",
+          "option_1": "5000",
+          "option_2": "20000",
+          "option_3": "50000",
+          "option_4": "10000",
+          "correct_answer": "4",
+          "note": "Each side is 100 cm, so the area is 100 × 100 = 10,000 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-69",
+          "category": "Medium · Circle circumference",
+          "question": "A hoop has circumference 44 cm. Using π ≈ 22/7, what is its diameter?",
+          "option_1": "14 cm",
+          "option_2": "12 cm",
+          "option_3": "16 cm",
+          "option_4": "22 cm",
+          "correct_answer": "1",
+          "note": "Diameter = circumference ÷ π ≈ 44 × 7 ÷ 22 = 14 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures"
+        },
+        {
+          "id": "mq-70",
+          "category": "Medium · Paint coverage",
+          "question": "Two walls measure 5 m by 3 m each. One can covers 8 m². How many whole cans are needed for one coat, assuming no doors, windows, or waste?",
+          "option_1": "2",
+          "option_2": "3",
+          "option_3": "4",
+          "option_4": "5",
+          "correct_answer": "3",
+          "note": "Area is 2 × 5 × 3 = 30 m². Three cans cover only 24 m², so you need four.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-71",
+          "category": "Hard · Sphere volume",
+          "question": "A ball has radius 9 cm. What is its exact volume?",
+          "option_1": "324 π cm³",
+          "option_2": "972 π cm³",
+          "option_3": "729 π cm³",
+          "option_4": "876 π cm³",
+          "correct_answer": "2",
+          "note": "Sphere volume is (4/3)πr³ = (4/3)π × 729 = 972π cm³.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/c-geometric-formulas"
+        },
+        {
+          "id": "mq-72",
+          "category": "Hardest · Cone size",
+          "question": "A cone has a perpendicular height of 12 cm and a volume of 196π cm³. What is the radius of its base?",
+          "option_1": "5 cm",
+          "option_2": "6 cm",
+          "option_3": "8 cm",
+          "option_4": "7 cm",
+          "correct_answer": "4",
+          "note": "Since volume = πr²h ÷ 3, 196 = 4r². This gives r² = 49 and radius 7 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/c-geometric-formulas"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "questions": [
+        {
+          "id": "mq-73",
+          "category": "Easy · Equivalent areas",
+          "question": "A rectangle measures 9 m by 4 m. A square has the same area. What is the side length of the square?",
+          "option_1": "4 m",
+          "option_2": "5 m",
+          "option_3": "6 m",
+          "option_4": "9 m",
+          "correct_answer": "3",
+          "note": "The rectangle covers 36 m². The square’s side length is √36 = 6 m.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-74",
+          "category": "Easy · Volume",
+          "question": "A cube has edges of 9 cm. What is its volume?",
+          "option_1": "729 cm³",
+          "option_2": "243 cm³",
+          "option_3": "486 cm³",
+          "option_4": "810 cm³",
+          "correct_answer": "1",
+          "note": "Volume is side³ = 9 × 9 × 9 = 729 cm³.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        },
+        {
+          "id": "mq-75",
+          "category": "Medium · Regular shape",
+          "question": "A regular hexagon has perimeter 54 cm. What is the length of one side?",
+          "option_1": "6 cm",
+          "option_2": "7 cm",
+          "option_3": "8 cm",
+          "option_4": "9 cm",
+          "correct_answer": "4",
+          "note": "A regular hexagon has six equal sides: 54 ÷ 6 = 9 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-76",
+          "category": "Medium · Arc and radii",
+          "question": "A quarter-circle slice has radius 14 cm. Using π ≈ 22/7, what is the whole boundary length, including both straight sides?",
+          "option_1": "22 cm",
+          "option_2": "50 cm",
+          "option_3": "28 cm",
+          "option_4": "44 cm",
+          "correct_answer": "2",
+          "note": "The arc is one quarter of a circumference of 88 cm, so it is 22 cm. Add two 14 cm radii to get 50 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures"
+        },
+        {
+          "id": "mq-77",
+          "category": "Hard · Rectangle and semicircle",
+          "question": "A rectangular window is 10 m wide and 6 m tall, with a semicircle of diameter 10 m added above it. What is the exact combined area?",
+          "option_1": "(60 + 25π/2) m²",
+          "option_2": "(60 + 25π/4) m²",
+          "option_3": "(60 + 16π/2) m²",
+          "option_4": "(60 + 49π/2) m²",
+          "correct_answer": "1",
+          "note": "Rectangle area = 60 m². The semicircle has radius 5 m and adds (25/2)π m². Total: (60 + 25π/2) m².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures"
+        },
+        {
+          "id": "mq-78",
+          "category": "Hardest · Filling a tank",
+          "question": "A tank measures 80 cm by 50 cm inside. It contains 96 litres of water. At what depth is the water? Use 1 L = 1,000 cm³.",
+          "option_1": "12 cm",
+          "option_2": "20 cm",
+          "option_3": "24 cm",
+          "option_4": "28 cm",
+          "correct_answer": "3",
+          "note": "The base area is 4,000 cm². Divide 96,000 cm³ by 4,000 cm² to get depth 24 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "questions": [
+        {
+          "id": "mq-79",
+          "category": "Easy · Triangle perimeter",
+          "question": "Two sides of a triangular banner are 8 cm and 10 cm. If its perimeter is 30 cm, how long is the third side?",
+          "option_1": "10 cm",
+          "option_2": "12 cm",
+          "option_3": "14 cm",
+          "option_4": "18 cm",
+          "correct_answer": "2",
+          "note": "Subtract the two known sides: 30 − 8 − 10 = 12 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-80",
+          "category": "Easy · Equivalent areas",
+          "question": "A circle has exact area 81π cm². What is its diameter?",
+          "option_1": "9 cm",
+          "option_2": "16 cm",
+          "option_3": "27 cm",
+          "option_4": "18 cm",
+          "correct_answer": "4",
+          "note": "Area = πr² gives r² = 81, so r = 9 cm. The diameter is 18 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures"
+        },
+        {
+          "id": "mq-81",
+          "category": "Medium · Volume and height",
+          "question": "A cuboid has volume 360 cm³ and a 12 cm by 5 cm rectangular base. What is its height?",
+          "option_1": "6 cm",
+          "option_2": "5 cm",
+          "option_3": "7 cm",
+          "option_4": "9 cm",
+          "correct_answer": "1",
+          "note": "Base area = 60 cm². Height = 360 ÷ 60 = 6 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        },
+        {
+          "id": "mq-82",
+          "category": "Medium · Floor border",
+          "question": "A square courtyard is 12 m on each side. A square lawn of side 10 m is centred in it. What is the paved area around the lawn?",
+          "option_1": "24 m²",
+          "option_2": "36 m²",
+          "option_3": "44 m²",
+          "option_4": "48 m²",
+          "correct_answer": "3",
+          "note": "Subtract the areas: 144 − 100 = 44 m².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures"
+        },
+        {
+          "id": "mq-83",
+          "category": "Hard · Cost and surface area",
+          "question": "A cube has side 6 cm. Coating all its faces costs ₹5 per square centimetre. What is the total cost, in rupees?",
+          "option_1": "1020",
+          "option_2": "1080",
+          "option_3": "1260",
+          "option_4": "1200",
+          "correct_answer": "2",
+          "note": "Surface area = 6 × 36 = 216 cm². At ₹5 per square centimetre, the cost is ₹1,080.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        },
+        {
+          "id": "mq-84",
+          "category": "Hardest · Displaced water",
+          "question": "A solid metal cube with 6 cm sides is fully submerged in a cylindrical vessel of base radius 6 cm. What is the exact rise in water level? Assume no water spills.",
+          "option_1": "3/π cm",
+          "option_2": "4/π cm",
+          "option_3": "9/π cm",
+          "option_4": "6/π cm",
+          "correct_answer": "4",
+          "note": "The cube displaces 216 cm³. The base area is 36π cm², so the water rises by 216 ÷ (36π) = 6/π cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        }
+      ]
     }
   ]
 }
