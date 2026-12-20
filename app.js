@@ -2,7 +2,7 @@
   'use strict';
   const params = new URLSearchParams(location.search), practice = params.get('practice') === '1';
   const $ = id => document.getElementById(id), submit = document.querySelector('.submit-button');
-  const hub = 'https://qwizbook.com/#post-mensuration-quiz';
+  const hub = 'https://qwizbook.com/';
   const first = '2026-12-17', prefix = 'mensuration', build = '20261219daily1';
   const localDay = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
   const today = localDay(), past = !practice && params.has('date'), day = past ? params.get('date') : today;
