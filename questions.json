@@ -1690,6 +1690,160 @@
           "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
         }
       ]
+    },
+    {
+      "date": "2027-01-07",
+      "questions": [
+        {
+          "id": "mq-127",
+          "category": "Easy · Length units",
+          "question": "A cable is 7,500 mm long. How long is it in metres?",
+          "option_1": "0.75 m",
+          "option_2": "75 m",
+          "option_3": "7.5 m",
+          "option_4": "750 m",
+          "correct_answer": "3",
+          "note": "There are 1,000 mm in a metre, so divide 7,500 by 1,000 to get 7.5 m.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/7-5-systems-of-measurement"
+        },
+        {
+          "id": "mq-128",
+          "category": "Easy · Kite perimeter",
+          "question": "A kite has two sides of 8 cm each and two sides of 13 cm each. Which expression gives its perimeter in centimetres?",
+          "option_1": "2 × (8 + 13)",
+          "option_2": "8 + 13",
+          "option_3": "3 × (8 + 13)",
+          "option_4": "8 + 8 + 13",
+          "correct_answer": "1",
+          "note": "Add all four sides: 8 + 8 + 13 + 13 = 42 cm.",
+          "source": "https://math.libretexts.org/Bookshelves/Applied_Mathematics/Math_For_Liberal_Art_Students_2e_(Diaz)/06%3A_Geometry/6.02%3A_Perimeter_Circumference_and_Area"
+        },
+        {
+          "id": "mq-129",
+          "category": "Medium · Parallelogram heights",
+          "question": "A parallelogram has sides of 6 cm and 10 cm. Its perpendicular height to the 10 cm side is 2.7 cm. What is its perpendicular height to the 6 cm side?",
+          "option_1": "2 cm",
+          "option_2": "5 cm",
+          "option_3": "6 cm",
+          "option_4": "4.5 cm",
+          "correct_answer": "4",
+          "note": "The area is 10 × 2.7 = 27 cm², whichever side you use as the base. Using the 6 cm side, the height is 27 ÷ 6 = 4.5 cm.",
+          "source": "https://openstax.org/books/contemporary-mathematics/pages/10-6-area"
+        },
+        {
+          "id": "mq-130",
+          "category": "Medium · Curved surface",
+          "question": "A cylindrical drum is 50 cm across. Its curved side, excluding both ends, has area 2,000π cm². Which expression gives its height in centimetres?",
+          "option_1": "2,000π ÷ 25π",
+          "option_2": "2,000π ÷ 50π",
+          "option_3": "2,000π ÷ (50π × 2)",
+          "option_4": "2,000π",
+          "correct_answer": "2",
+          "note": "The curved area is the base circumference times the height. The circumference is 50π cm, so the height is 2,000π ÷ 50π = 40 cm.",
+          "source": "https://openstax.org/books/contemporary-mathematics/pages/10-7-volume-and-surface-area"
+        },
+        {
+          "id": "mq-131",
+          "category": "Hard · Track perimeter",
+          "question": "A track has two 80 m straights and two semicircular ends, each 42 m across. Using π ≈ 22/7, how far is one lap measured along this track boundary?",
+          "option_1": "292 m",
+          "option_2": "212 m",
+          "option_3": "226 m",
+          "option_4": "424 m",
+          "correct_answer": "1",
+          "note": "The turns make one circle of diameter 42 m, so they total 132 m. The two straights add 160 m, giving 292 m.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures"
+        },
+        {
+          "id": "mq-132",
+          "category": "Hardest · Pyramid volume",
+          "question": "A pyramid has a square base with perimeter 48 cm. Its volume is 480 cm³. Which expression gives its perpendicular height in centimetres?",
+          "option_1": "480 ÷ 12²",
+          "option_2": "480 ÷ 36",
+          "option_3": "(3 × 480) ÷ 12²",
+          "option_4": "480",
+          "correct_answer": "3",
+          "note": "The base side is 12 cm, so its area is 144 cm². Because V = (base area × height) ÷ 3, the height is (3 × 480) ÷ 144 = 10 cm.",
+          "source": "https://openstax.org/books/calculus-volume-1/pages/6-2-determining-volumes-by-slicing"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "questions": [
+        {
+          "id": "mq-133",
+          "category": "Easy · Choosing a measure",
+          "question": "You are ordering carpet for a hall. Which measurement tells you how much floor it must cover?",
+          "option_1": "Length of the longest wall",
+          "option_2": "Hall volume",
+          "option_3": "Floor perimeter",
+          "option_4": "Area",
+          "correct_answer": "4",
+          "note": "Carpet covers a flat surface, so the quantity needed is the area of the floor.",
+          "source": "https://openstax.org/books/contemporary-mathematics/pages/10-6-area"
+        },
+        {
+          "id": "mq-134",
+          "category": "Easy · Overlapping lengths",
+          "question": "Two 20 cm by 12 cm cards are aligned to make one long rectangle. They overlap by a 4 cm strip spanning the full 12 cm width. How long is the resulting rectangle?",
+          "option_1": "4 cm",
+          "option_2": "36 cm",
+          "option_3": "40 cm",
+          "option_4": "240 cm",
+          "correct_answer": "2",
+          "note": "The 4 cm overlap was counted twice in 20 + 20. Subtract it once to get 36 cm.",
+          "source": "https://openstax.org/books/contemporary-mathematics/pages/10-6-area"
+        },
+        {
+          "id": "mq-135",
+          "category": "Medium · Filling time",
+          "question": "An empty tank holds 0.36 m³. A tap delivers 15 L each minute. How long will it take to fill the tank? Use 1 m³ = 1,000 L.",
+          "option_1": "24 minutes",
+          "option_2": "4 minutes",
+          "option_3": "1 hour",
+          "option_4": "1 hour and 24 minutes",
+          "correct_answer": "1",
+          "note": "The tank holds 360 L. At 15 L each minute, filling it takes 360 ÷ 15 = 24 minutes.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/7-5-systems-of-measurement"
+        },
+        {
+          "id": "mq-136",
+          "category": "Medium · Sector angle",
+          "question": "A sector of a circle of radius 12 cm has area 36π cm². What is the sector's central angle?",
+          "option_1": "120°",
+          "option_2": "180°",
+          "option_3": "90°",
+          "option_4": "270°",
+          "correct_answer": "3",
+          "note": "The whole circle has area 144π cm², so this sector occupies one-quarter of it. One-quarter of 360° is 90°.",
+          "source": "https://openstax.org/books/precalculus-2e/pages/5-1-angles"
+        },
+        {
+          "id": "mq-137",
+          "category": "Hard · Hemisphere surface",
+          "question": "A solid hemisphere of radius 6 cm is painted on its curved surface and its flat circular face. What exact area is painted?",
+          "option_1": "36π cm²",
+          "option_2": "108π cm²",
+          "option_3": "72π cm²",
+          "option_4": "1,080π cm²",
+          "correct_answer": "2",
+          "note": "The curved half of the sphere has area 72π cm², and the flat circle adds 36π cm², giving 108π cm².",
+          "source": "https://mathacademy.sg/study-guides/sec2-mensuration/"
+        },
+        {
+          "id": "mq-138",
+          "category": "Hardest · Rectangle dimensions",
+          "question": "A rectangular field has a perimeter of 94 m and an area of 540 m². Both side lengths are whole numbers of metres. How long is its longer side?",
+          "option_1": "24 m",
+          "option_2": "30 m",
+          "option_3": "45 m",
+          "option_4": "27 m",
+          "correct_answer": "4",
+          "note": "The side lengths add to 47 m and multiply to 540 m². The matching pair is 20 m and 27 m.",
+          "source": "https://openstax.org/books/contemporary-mathematics/pages/10-6-area"
+        }
+      ]
     }
   ]
 }
