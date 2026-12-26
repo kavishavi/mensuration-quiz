@@ -1844,6 +1844,160 @@
           "source": "https://openstax.org/books/contemporary-mathematics/pages/10-6-area"
         }
       ]
+    },
+    {
+      "date": "2027-01-09",
+      "questions": [
+        {
+          "id": "mq-139",
+          "category": "Easy · Circle vocabulary",
+          "question": "What is the distance all the way around a circle called?",
+          "option_1": "Radius",
+          "option_2": "Diameter",
+          "option_3": "Circumference",
+          "option_4": "Area",
+          "correct_answer": "3",
+          "note": "The circumference is the distance around a circle.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures"
+        },
+        {
+          "id": "mq-140",
+          "category": "Easy · Units of area",
+          "question": "Which unit is the most sensible for the floor area of a classroom?",
+          "option_1": "Square metres",
+          "option_2": "Square millimetres",
+          "option_3": "Metres",
+          "option_4": "Cubic metres",
+          "correct_answer": "1",
+          "note": "Area is measured in square units, and square metres suit a room-sized floor.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-141",
+          "category": "Medium · Squares",
+          "question": "A square has a diagonal of 10 cm. What is its area?",
+          "option_1": "25 cm²",
+          "option_2": "100 cm²",
+          "option_3": "40 cm²",
+          "option_4": "50 cm²",
+          "correct_answer": "4",
+          "note": "A square's area is half the product of its equal diagonals: 10 × 10 ÷ 2 = 50 cm².",
+          "source": "https://www.mathsisfun.com/geometry/rhombus.html"
+        },
+        {
+          "id": "mq-142",
+          "category": "Medium · Wheel diameter",
+          "question": "A wheel travels 440 m in 200 full turns without slipping. Using π ≈ 22/7, what is its diameter?",
+          "option_1": "35 cm",
+          "option_2": "70 cm",
+          "option_3": "140 cm",
+          "option_4": "220 cm",
+          "correct_answer": "2",
+          "note": "One turn covers 440 ÷ 200 = 2.2 m, or 220 cm. The diameter is 220 ÷ (22/7) = 70 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures"
+        },
+        {
+          "id": "mq-143",
+          "category": "Hard · Percentage change",
+          "question": "Each side of a square is made 20% longer. By what percentage does its area increase?",
+          "option_1": "44%",
+          "option_2": "20%",
+          "option_3": "40%",
+          "option_4": "144%",
+          "correct_answer": "1",
+          "note": "The new side is 1.2 times the old one, so the area is 1.2² = 1.44 times as large, a 44% increase.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-144",
+          "category": "Hardest · Sphere in a cube",
+          "question": "A cube has edges of 6 cm. What is the exact volume of the largest solid sphere that fits inside it?",
+          "option_1": "288π cm³",
+          "option_2": "216π cm³",
+          "option_3": "36π cm³",
+          "option_4": "144π cm³",
+          "correct_answer": "3",
+          "note": "The largest sphere has a diameter of 6 cm, so its radius is 3 cm. Its volume is (4/3)π × 3³ = 36π cm³.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-10",
+      "questions": [
+        {
+          "id": "mq-145",
+          "category": "Easy · Length units",
+          "question": "A road is 3.2 km long. How long is it in metres?",
+          "option_1": "320 m",
+          "option_2": "32 m",
+          "option_3": "32,000 m",
+          "option_4": "3,200 m",
+          "correct_answer": "4",
+          "note": "There are 1,000 m in a kilometre, so 3.2 × 1,000 = 3,200 m.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/7-5-systems-of-measurement"
+        },
+        {
+          "id": "mq-146",
+          "category": "Easy · Base area",
+          "question": "A cuboid has a base area of 24 cm² and a height of 5 cm. What is its volume?",
+          "option_1": "29 cm³",
+          "option_2": "120 cm³",
+          "option_3": "44 cm³",
+          "option_4": "60 cm³",
+          "correct_answer": "2",
+          "note": "Volume is base area × height: 24 × 5 = 120 cm³.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        },
+        {
+          "id": "mq-147",
+          "category": "Medium · Triangle from a diagonal",
+          "question": "A right-angled triangle has a hypotenuse of 13 cm and one other side of 5 cm. What is its area?",
+          "option_1": "30 cm²",
+          "option_2": "60 cm²",
+          "option_3": "32.5 cm²",
+          "option_4": "65 cm²",
+          "correct_answer": "1",
+          "note": "The third side is √(13² − 5²) = 12 cm. The two shorter sides are perpendicular, so the area is 5 × 12 ÷ 2 = 30 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem"
+        },
+        {
+          "id": "mq-148",
+          "category": "Medium · Equilateral triangles",
+          "question": "An equilateral triangle has sides of 8 cm. What is its exact area?",
+          "option_1": "32√3 cm²",
+          "option_2": "64√3 cm²",
+          "option_3": "16√3 cm²",
+          "option_4": "4√3 cm²",
+          "correct_answer": "3",
+          "note": "An equilateral triangle of side s has area (√3/4)s². With s = 8, that is 16√3 cm².",
+          "source": "https://byjus.com/maths/area-of-equilateral-triangle/"
+        },
+        {
+          "id": "mq-149",
+          "category": "Hard · Borders",
+          "question": "A 20 m by 15 m lawn has a path 1 m wide all around its outside. What is the area of the path?",
+          "option_1": "35 m²",
+          "option_2": "74 m²",
+          "option_3": "70 m²",
+          "option_4": "374 m²",
+          "correct_answer": "2",
+          "note": "The outer rectangle is 22 m by 17 m. Its area is 374 m². Take away the 300 m² lawn to get 74 m².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-150",
+          "category": "Hardest · Recasting",
+          "question": "A solid metal sphere of radius 3 cm is drawn into a cylindrical wire of radius 2 mm with no loss. How long is the wire?",
+          "option_1": "90 cm",
+          "option_2": "3 m",
+          "option_3": "27 m",
+          "option_4": "9 m",
+          "correct_answer": "4",
+          "note": "The sphere's volume is (4/3)π × 3³ = 36π cm³. The wire's cross-section is π × 0.2² = 0.04π cm². Dividing gives 900 cm, or 9 m.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        }
+      ]
     }
   ]
 }
