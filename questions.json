@@ -1998,6 +1998,160 @@
           "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
         }
       ]
+    },
+    {
+      "date": "2027-01-11",
+      "questions": [
+        {
+          "id": "mq-151",
+          "category": "Easy · Perimeter",
+          "question": "An equilateral triangle has sides of 14 cm. What is its perimeter?",
+          "option_1": "28 cm",
+          "option_2": "56 cm",
+          "option_3": "42 cm",
+          "option_4": "196 cm",
+          "correct_answer": "3",
+          "note": "All three sides are equal: 3 × 14 = 42 cm.",
+          "source": "https://byjus.com/maths/area-of-equilateral-triangle/"
+        },
+        {
+          "id": "mq-152",
+          "category": "Easy · Units of volume",
+          "question": "How many cubic centimetres make one litre?",
+          "option_1": "1,000",
+          "option_2": "100",
+          "option_3": "10",
+          "option_4": "500",
+          "correct_answer": "1",
+          "note": "One litre is the volume of a cube with 10 cm edges: 10 × 10 × 10 = 1,000 cm³.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/7-5-systems-of-measurement"
+        },
+        {
+          "id": "mq-153",
+          "category": "Medium · Circle radius",
+          "question": "A circle has an area of 154 cm². Using π ≈ 22/7, what is its radius?",
+          "option_1": "14 cm",
+          "option_2": "11 cm",
+          "option_3": "49 cm",
+          "option_4": "7 cm",
+          "correct_answer": "4",
+          "note": "r² = 154 × 7 ÷ 22 = 49, so r = 7 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures"
+        },
+        {
+          "id": "mq-154",
+          "category": "Medium · Area ratio",
+          "question": "Two squares have sides in the ratio 2 : 3. What is the ratio of their areas?",
+          "option_1": "2 : 3",
+          "option_2": "4 : 9",
+          "option_3": "8 : 27",
+          "option_4": "3 : 2",
+          "correct_answer": "2",
+          "note": "Area scales with the square of the side: 2² : 3² = 4 : 9.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-155",
+          "category": "Hard · Cube edges",
+          "question": "A cube has a total surface area of 294 cm². How long is each edge?",
+          "option_1": "7 cm",
+          "option_2": "6 cm",
+          "option_3": "21 cm",
+          "option_4": "49 cm",
+          "correct_answer": "1",
+          "note": "Each face has area 294 ÷ 6 = 49 cm², so the edge is 7 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        },
+        {
+          "id": "mq-156",
+          "category": "Hardest · Hemisphere volume",
+          "question": "What is the exact volume of a solid hemisphere of radius 3 cm?",
+          "option_1": "36π cm³",
+          "option_2": "9π cm³",
+          "option_3": "18π cm³",
+          "option_4": "27π cm³",
+          "correct_answer": "3",
+          "note": "A hemisphere is half a sphere: (2/3)π × 3³ = 18π cm³.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "questions": [
+        {
+          "id": "mq-157",
+          "category": "Easy · Solid shapes",
+          "question": "How many edges does a cube have?",
+          "option_1": "6",
+          "option_2": "8",
+          "option_3": "16",
+          "option_4": "12",
+          "correct_answer": "4",
+          "note": "A cube has 6 faces, 8 corners and 12 edges.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        },
+        {
+          "id": "mq-158",
+          "category": "Easy · Area",
+          "question": "A rectangle is 25 cm long and 4 cm wide. What is its area?",
+          "option_1": "58 cm²",
+          "option_2": "100 cm²",
+          "option_3": "29 cm²",
+          "option_4": "50 cm²",
+          "correct_answer": "2",
+          "note": "Area is length × width: 25 × 4 = 100 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-159",
+          "category": "Medium · Rhombus diagonal",
+          "question": "A rhombus has an area of 120 cm². One diagonal is 15 cm. How long is the other?",
+          "option_1": "16 cm",
+          "option_2": "8 cm",
+          "option_3": "4 cm",
+          "option_4": "32 cm",
+          "correct_answer": "1",
+          "note": "The area is half the product of the diagonals, so the other is 2 × 120 ÷ 15 = 16 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-160",
+          "category": "Medium · Curved surface area",
+          "question": "A cylinder has radius 7 cm and height 10 cm. Using π ≈ 22/7, what is its curved surface area?",
+          "option_1": "220 cm²",
+          "option_2": "748 cm²",
+          "option_3": "440 cm²",
+          "option_4": "1,540 cm²",
+          "correct_answer": "3",
+          "note": "Curved area is 2πrh = 2 × (22/7) × 7 × 10 = 440 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        },
+        {
+          "id": "mq-161",
+          "category": "Hard · Scaling a cylinder",
+          "question": "A cylinder's radius is doubled and its height is halved. What happens to its volume?",
+          "option_1": "It stays the same",
+          "option_2": "It doubles",
+          "option_3": "It halves",
+          "option_4": "It becomes four times as large",
+          "correct_answer": "2",
+          "note": "Volume is πr²h. The factors are 2² × 1/2 = 2, so the volume doubles.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        },
+        {
+          "id": "mq-162",
+          "category": "Hardest · Hollow pipe",
+          "question": "A pipe 100 cm long has an outer radius of 4 cm and an inner radius of 3 cm. What exact volume of material does it contain?",
+          "option_1": "100π cm³",
+          "option_2": "1,600π cm³",
+          "option_3": "900π cm³",
+          "option_4": "700π cm³",
+          "correct_answer": "4",
+          "note": "The cross-section is π(4² − 3²) = 7π cm². Over 100 cm that is 700π cm³.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        }
+      ]
     }
   ]
 }
