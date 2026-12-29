@@ -2152,6 +2152,160 @@
           "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
         }
       ]
+    },
+    {
+      "date": "2027-01-13",
+      "questions": [
+        {
+          "id": "mq-163",
+          "category": "Easy · Perimeter",
+          "question": "A regular nonagon has nine equal sides of 4 cm. What is its perimeter?",
+          "option_1": "32 cm",
+          "option_2": "40 cm",
+          "option_3": "36 cm",
+          "option_4": "13 cm",
+          "correct_answer": "3",
+          "note": "Nine sides of 4 cm each give 9 × 4 = 36 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-164",
+          "category": "Easy · Units of area",
+          "question": "How many square millimetres make one square centimetre?",
+          "option_1": "100",
+          "option_2": "10",
+          "option_3": "1,000",
+          "option_4": "10,000",
+          "correct_answer": "1",
+          "note": "1 cm is 10 mm, so 1 cm² = 10 mm × 10 mm = 100 mm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/7-5-systems-of-measurement"
+        },
+        {
+          "id": "mq-165",
+          "category": "Medium · Triangle formula",
+          "question": "Which expression gives the area of any triangle from its base and the perpendicular height to that base?",
+          "option_1": "base × height",
+          "option_2": "2 × (base + height)",
+          "option_3": "base + height",
+          "option_4": "½ × base × height",
+          "correct_answer": "4",
+          "note": "A triangle is half of a parallelogram with the same base and height, so its area is ½ × base × height.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-166",
+          "category": "Medium · Arc length",
+          "question": "A circle has radius 21 cm. Using π ≈ 22/7, how long is the arc cut off by a 60° angle at the centre?",
+          "option_1": "44 cm",
+          "option_2": "22 cm",
+          "option_3": "66 cm",
+          "option_4": "132 cm",
+          "correct_answer": "2",
+          "note": "The circumference is 132 cm. A 60° angle is one sixth of a turn, so the arc is 22 cm.",
+          "source": "https://openstax.org/books/precalculus-2e/pages/5-1-angles"
+        },
+        {
+          "id": "mq-167",
+          "category": "Hard · Same perimeter",
+          "question": "A wire bent into a circle of circumference 88 cm is reshaped into a square. What is the side of the square?",
+          "option_1": "22 cm",
+          "option_2": "44 cm",
+          "option_3": "8 cm",
+          "option_4": "28 cm",
+          "correct_answer": "1",
+          "note": "The wire length stays 88 cm, so each side is 88 ÷ 4 = 22 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures"
+        },
+        {
+          "id": "mq-168",
+          "category": "Hardest · Frustum",
+          "question": "A frustum of a cone has height 6 cm and end radii of 3 cm and 6 cm. What is its exact volume?",
+          "option_1": "162π cm³",
+          "option_2": "54π cm³",
+          "option_3": "126π cm³",
+          "option_4": "216π cm³",
+          "correct_answer": "3",
+          "note": "Volume = (πh/3)(R² + Rr + r²) = 2π(36 + 18 + 9) = 126π cm³.",
+          "source": "https://byjus.com/maths/frustum-of-cone/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-14",
+      "questions": [
+        {
+          "id": "mq-169",
+          "category": "Easy · Square area",
+          "question": "A square has sides of 12 cm. What is its area?",
+          "option_1": "48 cm²",
+          "option_2": "24 cm²",
+          "option_3": "124 cm²",
+          "option_4": "144 cm²",
+          "correct_answer": "4",
+          "note": "Area of a square is side × side: 12 × 12 = 144 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-170",
+          "category": "Easy · Box volume",
+          "question": "A box is 10 cm long, 7 cm wide and 3 cm high inside. What is its volume?",
+          "option_1": "20 cm³",
+          "option_2": "210 cm³",
+          "option_3": "242 cm³",
+          "option_4": "70 cm³",
+          "correct_answer": "2",
+          "note": "Volume is 10 × 7 × 3 = 210 cm³.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        },
+        {
+          "id": "mq-171",
+          "category": "Medium · Square diagonal",
+          "question": "A square has sides of 7 cm. What is the exact length of its diagonal?",
+          "option_1": "7√2 cm",
+          "option_2": "14 cm",
+          "option_3": "7√3 cm",
+          "option_4": "49 cm",
+          "correct_answer": "1",
+          "note": "By Pythagoras, the diagonal is √(7² + 7²) = 7√2 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem"
+        },
+        {
+          "id": "mq-172",
+          "category": "Medium · Rhombus height",
+          "question": "A rhombus has sides of 10 cm and a perpendicular height of 6 cm. What is its area?",
+          "option_1": "160 cm²",
+          "option_2": "320 cm²",
+          "option_3": "60 cm²",
+          "option_4": "120 cm²",
+          "correct_answer": "3",
+          "note": "A rhombus is a parallelogram, so its area is side × perpendicular height: 10 × 6 = 60 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-173",
+          "category": "Hard · Scaling a cube",
+          "question": "Each edge of a cube is doubled. By what factor does its total surface area grow?",
+          "option_1": "2",
+          "option_2": "4",
+          "option_3": "6",
+          "option_4": "8",
+          "correct_answer": "2",
+          "note": "Surface area depends on the square of the edge, and 2² = 4.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        },
+        {
+          "id": "mq-174",
+          "category": "Hardest · Tent canvas",
+          "question": "A conical tent has radius 7 m and slant height 10 m. Using π ≈ 22/7, how much canvas covers its curved surface?",
+          "option_1": "440 m²",
+          "option_2": "154 m²",
+          "option_3": "374 m²",
+          "option_4": "220 m²",
+          "correct_answer": "4",
+          "note": "Curved surface area is πrl = (22/7) × 7 × 10 = 220 m².",
+          "source": "https://byjus.com/maths/mensuration/"
+        }
+      ]
     }
   ]
 }
