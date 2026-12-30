@@ -2306,6 +2306,160 @@
           "source": "https://byjus.com/maths/mensuration/"
         }
       ]
+    },
+    {
+      "date": "2027-01-15",
+      "questions": [
+        {
+          "id": "mq-175",
+          "category": "Easy · Perimeter",
+          "question": "A rectangular field is 23 m long and 7 m wide. What is its perimeter?",
+          "option_1": "30 m",
+          "option_2": "161 m",
+          "option_3": "60 m",
+          "option_4": "53 m",
+          "correct_answer": "3",
+          "note": "Perimeter is 2 × (23 + 7) = 60 m.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-176",
+          "category": "Easy · Solid shapes",
+          "question": "How many vertices, or corners, does a cube have?",
+          "option_1": "8",
+          "option_2": "6",
+          "option_3": "12",
+          "option_4": "4",
+          "correct_answer": "1",
+          "note": "A cube has 8 corners, 6 faces and 12 edges.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        },
+        {
+          "id": "mq-177",
+          "category": "Medium · Circle area",
+          "question": "A circle has a diameter of 28 cm. Using π ≈ 22/7, what is its area?",
+          "option_1": "88 cm²",
+          "option_2": "2,464 cm²",
+          "option_3": "308 cm²",
+          "option_4": "616 cm²",
+          "correct_answer": "4",
+          "note": "The radius is 14 cm, so the area is (22/7) × 14² = 616 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures"
+        },
+        {
+          "id": "mq-178",
+          "category": "Medium · Ratio of sides",
+          "question": "A rectangle has perimeter 48 cm and its sides are in the ratio 5 : 3. What is its longer side?",
+          "option_1": "9 cm",
+          "option_2": "15 cm",
+          "option_3": "30 cm",
+          "option_4": "18 cm",
+          "correct_answer": "2",
+          "note": "Length plus width is 24 cm. Five of the 8 equal parts is 15 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-179",
+          "category": "Hard · Cube surface",
+          "question": "A cube has a volume of 1,000 cm³. What is its total surface area?",
+          "option_1": "600 cm²",
+          "option_2": "100 cm²",
+          "option_3": "400 cm²",
+          "option_4": "1,000 cm²",
+          "correct_answer": "1",
+          "note": "The edge is 10 cm, so the six faces total 6 × 100 = 600 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        },
+        {
+          "id": "mq-180",
+          "category": "Hardest · Sphere surface",
+          "question": "Using π ≈ 22/7, what is the surface area of a sphere of radius 14 cm?",
+          "option_1": "616 cm²",
+          "option_2": "154 cm²",
+          "option_3": "2,464 cm²",
+          "option_4": "308 cm²",
+          "correct_answer": "3",
+          "note": "Surface area is 4πr² = 4 × (22/7) × 196 = 2,464 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-16",
+      "questions": [
+        {
+          "id": "mq-181",
+          "category": "Easy · Land units",
+          "question": "How many square metres are in one hectare?",
+          "option_1": "100",
+          "option_2": "1,000",
+          "option_3": "100,000",
+          "option_4": "10,000",
+          "correct_answer": "4",
+          "note": "A hectare is a square 100 m on each side.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/7-5-systems-of-measurement"
+        },
+        {
+          "id": "mq-182",
+          "category": "Easy · Trapezium",
+          "question": "A trapezium has parallel sides of 9 cm and 15 cm and a height of 4 cm. What is its area?",
+          "option_1": "96 cm²",
+          "option_2": "48 cm²",
+          "option_3": "28 cm²",
+          "option_4": "60 cm²",
+          "correct_answer": "2",
+          "note": "Area is (9 + 15) ÷ 2 × 4 = 48 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-183",
+          "category": "Medium · Cylinder volume",
+          "question": "A cylinder has radius 7 cm and height 5 cm. Using π ≈ 22/7, what is its volume?",
+          "option_1": "770 cm³",
+          "option_2": "1,540 cm³",
+          "option_3": "2,200 cm³",
+          "option_4": "3,850 cm³",
+          "correct_answer": "1",
+          "note": "Volume is πr²h = (22/7) × 49 × 5 = 770 cm³.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        },
+        {
+          "id": "mq-184",
+          "category": "Medium · Cone volume",
+          "question": "A cone has base radius 6 cm and height 7 cm. What is its exact volume?",
+          "option_1": "252π cm³",
+          "option_2": "42π cm³",
+          "option_3": "84π cm³",
+          "option_4": "168π cm³",
+          "correct_answer": "3",
+          "note": "Volume is (1/3)πr²h = (1/3) × π × 36 × 7 = 84π cm³.",
+          "source": "https://byjus.com/maths/mensuration/"
+        },
+        {
+          "id": "mq-185",
+          "category": "Hard · Percentage growth",
+          "question": "Each edge of a cube is made 50% longer. By what percentage does its volume increase?",
+          "option_1": "150%",
+          "option_2": "237.5%",
+          "option_3": "125%",
+          "option_4": "337.5%",
+          "correct_answer": "2",
+          "note": "The new volume is 1.5³ = 3.375 times the old, an increase of 237.5%.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        },
+        {
+          "id": "mq-186",
+          "category": "Hardest · Paint coverage",
+          "question": "A closed box is 5 m by 4 m by 3 m. What is the total area of its six faces?",
+          "option_1": "47 m²",
+          "option_2": "60 m²",
+          "option_3": "74 m²",
+          "option_4": "94 m²",
+          "correct_answer": "4",
+          "note": "Total area is 2 × (5×4 + 5×3 + 4×3) = 94 m².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        }
+      ]
     }
   ]
 }
