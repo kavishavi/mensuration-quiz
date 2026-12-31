@@ -2460,6 +2460,160 @@
           "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
         }
       ]
+    },
+    {
+      "date": "2027-01-17",
+      "questions": [
+        {
+          "id": "mq-187",
+          "category": "Easy · Perimeter",
+          "question": "A triangle has sides of 7 cm, 9 cm and 11 cm. What is its perimeter?",
+          "option_1": "16 cm",
+          "option_2": "20 cm",
+          "option_3": "27 cm",
+          "option_4": "63 cm",
+          "correct_answer": "3",
+          "note": "Add the three sides: 7 + 9 + 11 = 27 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-188",
+          "category": "Easy · Solid shapes",
+          "question": "How many flat faces does a cuboid have?",
+          "option_1": "6",
+          "option_2": "4",
+          "option_3": "8",
+          "option_4": "12",
+          "correct_answer": "1",
+          "note": "A cuboid has six rectangular faces.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        },
+        {
+          "id": "mq-189",
+          "category": "Medium · Square",
+          "question": "A square has an area of 196 cm². What is its perimeter?",
+          "option_1": "14 cm",
+          "option_2": "28 cm",
+          "option_3": "49 cm",
+          "option_4": "56 cm",
+          "correct_answer": "4",
+          "note": "The side is 14 cm, so the perimeter is 4 × 14 = 56 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-190",
+          "category": "Medium · Circle",
+          "question": "A circle has a radius of 35 cm. Using π ≈ 22/7, what is its circumference?",
+          "option_1": "110 cm",
+          "option_2": "220 cm",
+          "option_3": "440 cm",
+          "option_4": "350 cm",
+          "correct_answer": "2",
+          "note": "Circumference is 2 × (22/7) × 35 = 220 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures"
+        },
+        {
+          "id": "mq-191",
+          "category": "Hard · Surface area",
+          "question": "A closed cuboid measures 8 cm by 5 cm by 3 cm. What is its total surface area?",
+          "option_1": "158 cm²",
+          "option_2": "120 cm²",
+          "option_3": "79 cm²",
+          "option_4": "134 cm²",
+          "correct_answer": "1",
+          "note": "Total area is 2 × (40 + 24 + 15) = 158 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        },
+        {
+          "id": "mq-192",
+          "category": "Hardest · Cylinder",
+          "question": "A cylinder has radius 5 cm and curved surface area 120π cm². What is its exact volume?",
+          "option_1": "600π cm³",
+          "option_2": "120π cm³",
+          "option_3": "300π cm³",
+          "option_4": "150π cm³",
+          "correct_answer": "3",
+          "note": "2π × 5 × h = 120π gives h = 12 cm, so volume is π × 25 × 12 = 300π cm³.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-18",
+      "questions": [
+        {
+          "id": "mq-193",
+          "category": "Easy · Basic terms",
+          "question": "Which word means the amount of space that a solid object takes up?",
+          "option_1": "Area",
+          "option_2": "Length",
+          "option_3": "Perimeter",
+          "option_4": "Volume",
+          "correct_answer": "4",
+          "note": "Volume measures three-dimensional space, in cubic units.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        },
+        {
+          "id": "mq-194",
+          "category": "Easy · Units",
+          "question": "How many millimetres are there in 4.5 centimetres?",
+          "option_1": "450",
+          "option_2": "45",
+          "option_3": "4.5",
+          "option_4": "54",
+          "correct_answer": "2",
+          "note": "1 cm = 10 mm, so 4.5 cm = 45 mm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/7-5-systems-of-measurement"
+        },
+        {
+          "id": "mq-195",
+          "category": "Medium · Triangle",
+          "question": "A triangle has a base of 16 cm and a perpendicular height of 7 cm. What is its area?",
+          "option_1": "56 cm²",
+          "option_2": "112 cm²",
+          "option_3": "23 cm²",
+          "option_4": "46 cm²",
+          "correct_answer": "1",
+          "note": "Area is half × 16 × 7 = 56 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-196",
+          "category": "Medium · Rhombus",
+          "question": "A rhombus has diagonals of 24 cm and 10 cm. What is its perimeter?",
+          "option_1": "68 cm",
+          "option_2": "34 cm",
+          "option_3": "52 cm",
+          "option_4": "120 cm",
+          "correct_answer": "3",
+          "note": "The half-diagonals 12 and 5 give a side of 13 cm, so the perimeter is 52 cm.",
+          "source": "https://www.mathsisfun.com/geometry/rhombus.html"
+        },
+        {
+          "id": "mq-197",
+          "category": "Hard · Sphere",
+          "question": "A sphere has a radius of 21 cm. Using π ≈ 22/7, what is its volume?",
+          "option_1": "5,544 cm³",
+          "option_2": "38,808 cm³",
+          "option_3": "4,851 cm³",
+          "option_4": "9,702 cm³",
+          "correct_answer": "2",
+          "note": "Volume is (4/3) × (22/7) × 21³ = 38,808 cm³.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        },
+        {
+          "id": "mq-198",
+          "category": "Hardest · Cone",
+          "question": "A cone has base radius 6 cm and perpendicular height 8 cm. What is its exact curved surface area?",
+          "option_1": "48π cm²",
+          "option_2": "96π cm²",
+          "option_3": "36π cm²",
+          "option_4": "60π cm²",
+          "correct_answer": "4",
+          "note": "The slant height is 10 cm, so curved area is π × 6 × 10 = 60π cm².",
+          "source": "https://www.mathsisfun.com/geometry/cone.html"
+        }
+      ]
     }
   ]
 }
