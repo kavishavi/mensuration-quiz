@@ -2614,6 +2614,160 @@
           "source": "https://www.mathsisfun.com/geometry/cone.html"
         }
       ]
+    },
+    {
+      "date": "2027-01-19",
+      "questions": [
+        {
+          "id": "mq-199",
+          "category": "Easy · Perimeter",
+          "question": "A regular heptagon has seven equal sides of 5 cm. What is its perimeter?",
+          "option_1": "25 cm",
+          "option_2": "30 cm",
+          "option_3": "35 cm",
+          "option_4": "40 cm",
+          "correct_answer": "3",
+          "note": "Perimeter is 7 × 5 = 35 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-200",
+          "category": "Easy · Units",
+          "question": "Which unit is the most sensible for measuring the distance between two cities?",
+          "option_1": "Kilometre",
+          "option_2": "Millimetre",
+          "option_3": "Litre",
+          "option_4": "Square metre",
+          "correct_answer": "1",
+          "note": "Long distances are usually measured in kilometres.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/7-5-systems-of-measurement"
+        },
+        {
+          "id": "mq-201",
+          "category": "Medium · Right triangle",
+          "question": "A right triangle has perpendicular sides of 9 cm and 12 cm. What is its perimeter?",
+          "option_1": "21 cm",
+          "option_2": "54 cm",
+          "option_3": "30 cm",
+          "option_4": "36 cm",
+          "correct_answer": "4",
+          "note": "The third side is 15 cm, so the perimeter is 9 + 12 + 15 = 36 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem"
+        },
+        {
+          "id": "mq-202",
+          "category": "Medium · Cube",
+          "question": "A cube has a volume of 343 cm³. What is the length of one edge?",
+          "option_1": "6 cm",
+          "option_2": "7 cm",
+          "option_3": "8 cm",
+          "option_4": "9 cm",
+          "correct_answer": "2",
+          "note": "7 × 7 × 7 = 343, so each edge is 7 cm.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        },
+        {
+          "id": "mq-203",
+          "category": "Hard · Semicircle",
+          "question": "A semicircle has a radius of 14 cm. Using π ≈ 22/7, what is its area?",
+          "option_1": "308 cm²",
+          "option_2": "616 cm²",
+          "option_3": "154 cm²",
+          "option_4": "88 cm²",
+          "correct_answer": "1",
+          "note": "Half of (22/7) × 14² is 308 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures"
+        },
+        {
+          "id": "mq-204",
+          "category": "Hardest · Cylinder",
+          "question": "A closed cylinder has radius 7 cm and height 13 cm. Using π ≈ 22/7, what is its total surface area?",
+          "option_1": "572 cm²",
+          "option_2": "726 cm²",
+          "option_3": "880 cm²",
+          "option_4": "308 cm²",
+          "correct_answer": "3",
+          "note": "Total area is 2 × (22/7) × 7 × (7 + 13) = 880 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-20",
+      "questions": [
+        {
+          "id": "mq-205",
+          "category": "Easy · Basic shapes",
+          "question": "Which shape always has four equal sides and four right angles?",
+          "option_1": "Rhombus",
+          "option_2": "Rectangle",
+          "option_3": "Trapezoid",
+          "option_4": "Square",
+          "correct_answer": "4",
+          "note": "A square has both equal sides and right angles.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+        },
+        {
+          "id": "mq-206",
+          "category": "Easy · Capacity",
+          "question": "How many millilitres are there in 2.5 litres?",
+          "option_1": "250",
+          "option_2": "2,500",
+          "option_3": "25,000",
+          "option_4": "25",
+          "correct_answer": "2",
+          "note": "1 litre = 1,000 mL, so 2.5 litres = 2,500 mL.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/7-5-systems-of-measurement"
+        },
+        {
+          "id": "mq-207",
+          "category": "Medium · Kite",
+          "question": "A kite has diagonals of 12 cm and 18 cm. What is its area?",
+          "option_1": "108 cm²",
+          "option_2": "216 cm²",
+          "option_3": "60 cm²",
+          "option_4": "54 cm²",
+          "correct_answer": "1",
+          "note": "A kite’s area is half the product of its diagonals: 108 cm².",
+          "source": "https://www.mathsisfun.com/geometry/kite.html"
+        },
+        {
+          "id": "mq-208",
+          "category": "Medium · Rectangle",
+          "question": "A rectangle has a diagonal of 17 cm and one side of 8 cm. What is its area?",
+          "option_1": "136 cm²",
+          "option_2": "60 cm²",
+          "option_3": "120 cm²",
+          "option_4": "50 cm²",
+          "correct_answer": "3",
+          "note": "The other side is 15 cm, so the area is 8 × 15 = 120 cm².",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem"
+        },
+        {
+          "id": "mq-209",
+          "category": "Hard · Cone",
+          "question": "A cone has radius 7 cm and perpendicular height 24 cm. Using π ≈ 22/7, what is its volume?",
+          "option_1": "3,696 cm³",
+          "option_2": "1,232 cm³",
+          "option_3": "1,100 cm³",
+          "option_4": "528 cm³",
+          "correct_answer": "2",
+          "note": "Volume is (1/3) × (22/7) × 7² × 24 = 1,232 cm³.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        },
+        {
+          "id": "mq-210",
+          "category": "Hardest · Scaling",
+          "question": "The radius of a sphere is tripled. By what factor does its volume grow?",
+          "option_1": "3",
+          "option_2": "9",
+          "option_3": "81",
+          "option_4": "27",
+          "correct_answer": "4",
+          "note": "Volume scales with the cube of the radius, so it grows 27 times.",
+          "source": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+        }
+      ]
     }
   ]
 }
